@@ -74,7 +74,7 @@ object ThemePreset {
         altKeyBackgroundColor = 0xffe1e1e1,
         // Google Pinyin's symbol color on alphabet key: #4e4e4e
         altKeyTextColor = 0xff6e6e6e,
-        accentKeyBackgroundColor = 0xff4285f4,
+        accentKeyBackgroundColor = 0xff059669,
         accentKeyTextColor = 0xffffffff,
         keyPressHighlightColor = 0x1f000000,
         keyShadowColor = 0xffc2c2c2,
@@ -83,7 +83,7 @@ object ThemePreset {
         spaceBarColor = 0xffdbdbdb,
         dividerColor = 0x1f000000,
         clipboardEntryColor = 0xffffffff,
-        genericActiveBackgroundColor = 0xff5e97f6,
+        genericActiveBackgroundColor = 0xff059669,
         genericActiveForegroundColor = 0xffffffff
     )
 
@@ -101,7 +101,7 @@ object ThemePreset {
         altKeyBackgroundColor = 0xff373737,
         // Google Pinyin's symbol color on alphabet key: #d6d6d6
         altKeyTextColor = 0xffacacac,
-        accentKeyBackgroundColor = 0xff5e97f6,
+        accentKeyBackgroundColor = 0xff34d399,
         accentKeyTextColor = 0xffffffff,
         keyPressHighlightColor = 0x33ffffff,
         keyShadowColor = 0xff252525,
@@ -110,7 +110,7 @@ object ThemePreset {
         spaceBarColor = 0xff4a4a4a,
         dividerColor = 0x1fffffff,
         clipboardEntryColor = 0xff464646,
-        genericActiveBackgroundColor = 0xff5e97f6,
+        genericActiveBackgroundColor = 0xff059669,
         genericActiveForegroundColor = 0xfffafafa
     )
 
@@ -262,7 +262,7 @@ object ThemePreset {
         candidateCommentColor = 0xc9ffffff,
         altKeyBackgroundColor = 0x0cffffff,
         altKeyTextColor = 0xc9ffffff,
-        accentKeyBackgroundColor = 0xff5e97f6,
+        accentKeyBackgroundColor = 0xff34d399,
         accentKeyTextColor = 0xffffffff,
         keyPressHighlightColor = 0x1f000000,
         keyShadowColor = 0x00000000,
@@ -271,7 +271,7 @@ object ThemePreset {
         spaceBarColor = 0x4bffffff,
         dividerColor = 0x1fffffff,
         clipboardEntryColor = 0x32ffffff,
-        genericActiveBackgroundColor = 0xff5e97f6,
+        genericActiveBackgroundColor = 0xff059669,
         genericActiveForegroundColor = 0xfffafafa
     )
 
@@ -291,7 +291,7 @@ object ThemePreset {
         candidateCommentColor = 0xb9000000,
         altKeyBackgroundColor = 0x0cffffff,
         altKeyTextColor = 0xb9000000,
-        accentKeyBackgroundColor = 0xff5e97f6,
+        accentKeyBackgroundColor = 0xff34d399,
         accentKeyTextColor = 0xffffffff,
         keyPressHighlightColor = 0x1f000000,
         keyShadowColor = 0x00000000,
@@ -300,7 +300,7 @@ object ThemePreset {
         spaceBarColor = 0x5affffff,
         dividerColor = 0x1f000000,
         clipboardEntryColor = 0x4bffffff,
-        genericActiveBackgroundColor = 0xff5e97f6,
+        genericActiveBackgroundColor = 0xff059669,
         genericActiveForegroundColor = 0xffffffff
     )
 
