@@ -1,0 +1,38 @@
+name: XiaoanShurufa
+
+on:
+  push:
+    branches:
+      - xiaoan-shurufa
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v4
+      - name: Install CMake 3.31.6
+        run: sdkmanager --install "cmake;3.31.6"
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y extra-cmake-modules gettext
+      - name: Build release APK
+        run: ./gradlew :app:assembleRelease
+      - name: Prepare artifact
+        run: |
+          mkdir -p XiaoanShurufa
+          apk="$(find app/build/outputs/apk/release -name '*.apk' -print -quit)"
+          test -n "$apk"
+          cp "$apk" XiaoanShurufa/xiaoan-shurufa.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: XiaoanShurufa
+          path: XiaoanShurufa/xiaoan-shurufa.apk
